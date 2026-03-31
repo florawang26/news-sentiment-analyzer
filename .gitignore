@@ -1,4 +1,5 @@
 key.txt
+openai_key.txt
 __pycache__/
 *.pyc
 .venv/
